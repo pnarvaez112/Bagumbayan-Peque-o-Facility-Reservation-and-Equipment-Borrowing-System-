@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Reservations List - Barangay System</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <nav>
-    <h1>Barangay Reservation</h1>
+    <h1><a href="list.html">Barangay Reservation</a></h1>
     <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')">☰</button>
     <ul class="nav-links">
-      <li><a href="list.html">Reservations</a></li>
+      <li><a href="list.html" aria-current="page">Reservations</a></li>
       <li><a href="form.html">New Reservation</a></li>
       <li><a href="#">Facilities</a></li>
       <li><a href="#">Logout</a></li>
@@ -62,7 +62,7 @@
             <td data-label="Date">Nov 09, 2026 (08:00 - 12:00)</td>
             <td data-label="Status"><span class="badge badge-pending">Pending</span></td>
             <td data-label="Actions">
-              <a href="#" class="btn btn-secondary btn-sm">Edit</a>
+              <a href="form.html" class="btn btn-secondary btn-sm">Edit</a>
               <a href="#" class="btn btn-danger btn-sm">Cancel</a>
             </td>
           </tr>
