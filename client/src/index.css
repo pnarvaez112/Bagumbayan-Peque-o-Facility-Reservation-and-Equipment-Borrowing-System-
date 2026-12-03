@@ -1,0 +1,21 @@
+:root {
+  --color-primary: #0b3d5c; --color-bg: #f5f7fa; --color-text: #12263a;
+  --color-success: #23683f; --color-warning: #8a6d00; --color-error: #a8352a;
+  --font-heading: "Poppins", Arial, sans-serif; --font-body: "Inter", Arial, sans-serif;
+  --radius: 8px; --border: #d1d5db;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font-body); background-color: var(--color-bg); color: var(--color-text); padding: 20px; }
+.container { max-width: 1100px; margin: 0 auto; background: white; padding: 2rem; border-radius: var(--radius); box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+h1 { font-family: var(--font-heading); color: var(--color-primary); margin-bottom: 1rem; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+th, td { text-align: left; padding: 12px; border-bottom: 1px solid var(--border); }
+th { background-color: var(--color-bg); color: var(--color-primary); }
+.badge { padding: 4px 10px; border-radius: 12px; font-size: 0.85rem; font-weight: bold; color: white; }
+.badge.Pending { background-color: var(--color-warning); }
+.badge.Approved { background-color: var(--color-success); }
+.badge.Rejected { background-color: var(--color-error); }
+.badge.Cancelled { background-color: #6b7280; }
+.badge.Completed { background-color: var(--color-primary); }
+.btn-danger { padding: 6px 12px; border-radius: var(--radius); border: none; cursor: pointer; background-color: var(--color-error); color: white; }
+.table-wrap { overflow-x: auto; }
