@@ -3,7 +3,7 @@ import "dotenv/config";
 
 export const pool = new pg.Pool({
   connectionString: process.env.DATABASE_URL,
-  ssl: false,
+  ssl: { rejectUnauthorized: false },
   max: 3,
 });
 
