@@ -1,4 +1,4 @@
-const API = "http://localhost:3000/api";
+const API = (import.meta.env.VITE_API_URL || "http://localhost:3000") + "/api";
 
 async function request(url, options) {
   const res = await fetch(url, options);
